@@ -11,13 +11,14 @@ include_directories("include")
 set(LAUNCHER_SRCS
     "include/mochi/config.h"
     "include/mochi/defs.h"
+    "include/mochi/api.h"
     "src/launcher/app.hpp"
     "src/launcher/app.cpp"
     "src/launcher/main.cpp"
-        src/launcher/string.cpp
-        src/launcher/util.hpp
-        src/launcher/util.cpp
-        src/launcher/memory.cpp
+    src/launcher/string.cpp
+    src/launcher/util.hpp
+    src/launcher/util.cpp
+    src/launcher/memory.cpp
 )
 
 add_executable(launcher ${LAUNCHER_SRCS})

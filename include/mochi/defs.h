@@ -4,10 +4,12 @@
 
 // Conditionally include the C and C++ versions.
 #if !defined(__cplusplus)
+#include <cstdarg.h>
 #include <stdbool.h>
 #include <stddef.h>
 #include <stdint.h>
 #else
+#include <cstdarg>
 #include <cstddef>
 #include <cstdint>
 #endif
